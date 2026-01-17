@@ -1,0 +1,42 @@
+# Terraform files
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configs
+.terraformrc
+terraform.rc
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Environment variables
+.env
+.env.local
+terraform.tfvars
+!terraform.tfvars.example
+
+# OS
+Thumbs.db
+.vagrant/
+
+# Local overrides
+local.tf
